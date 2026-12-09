@@ -14,7 +14,8 @@ Gurobi images:
 
 # Supported tags
 
-* [0.0.6,latest](https://github.com/Gurobi/docker-manager-operator/blob/main/0.0.6)
+* [14.0.0,latest](https://github.com/Gurobi/docker-manager-operator/blob/main/14.0.0)
+* [0.0.6](https://github.com/Gurobi/docker-manager-operator/blob/main/0.0.6)
 * [0.0.5](https://github.com/Gurobi/docker-manager-operator/blob/main/0.0.5)
 
 # Quick reference (cont.)
